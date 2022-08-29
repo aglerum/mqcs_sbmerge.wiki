@@ -13,7 +13,7 @@ Process Overview
         1. Export as Binary or XML
 1. Parse your bibliographic records to locate fields containing .
     1. Use Python, XSLT, Excel, or MarcEdit to parse fields containing 
-1. If you export bibs as XML, you can send to Alex or Annie and they will parse for you
+        1. If you export bibs as XML, you can send to Alex or Annie and they will parse for you
 1. Analyze the data to identify local fields and general fields
 1. Look at the data in terms of individual fields (500 fields, 501 fields, etc.)
 1. Flag as general, local, or mixed
