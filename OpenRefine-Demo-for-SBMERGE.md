@@ -11,8 +11,8 @@ Process Overview
     1. Filter your set using an indication rule.
     1. Export your bib records using the “Export Bibliographic Records” job.
         1. Export as Binary or XML
-2. Parse your bibliographic records to locate fields containing .
-> 1. Use Python, XSLT, Excel, or MarcEdit to parse fields containing 
+1. Parse your bibliographic records to locate fields containing .
+    1. Use Python, XSLT, Excel, or MarcEdit to parse fields containing 
 1. If you export bibs as XML, you can send to Alex or Annie and they will parse for you
 1. Analyze the data to identify local fields and general fields
 1. Look at the data in terms of individual fields (500 fields, 501 fields, etc.)
